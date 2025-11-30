@@ -1,0 +1,382 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Complete | Kitab Manzil</title>
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body 
+        {
+            font-family: 'Lato', sans-serif;
+            background: linear-gradient(to bottom, #7a98b3 0%, #b8c9d9 100%);
+            min-height: 100vh;
+        }
+
+        header 
+        {
+            background: #6b8ba3;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo-section
+        {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo 
+        {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+        }
+
+        .brand-name 
+        {
+            color: #2d3e50;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .brand-tagline 
+        {
+            color: #4a5f75;
+            font-size: 12px;
+        }
+
+        .search-bar 
+        {
+            flex: 1;
+            max-width: 500px;
+            margin: 0 40px;
+            position: relative;
+        }
+
+        .search-bar input 
+        {
+            width: 100%;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+        }
+
+        .search-bar select 
+        {
+            position: absolute;
+            right: 50px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .search-bar button 
+        {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .user-section 
+        {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .user-links a 
+        {
+            display: block;
+            color: #2d3e50;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .cart-icon 
+        {
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        main 
+        {
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        h1 
+        {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 56px;
+            color: #2d3e50;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .subtitle 
+        {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 24px;
+            color: #4a5f75;
+            margin-bottom: 50px;
+        }
+
+        .checkmark 
+        {
+            width: 120px;
+            height: 120px;
+            border: 5px solid #2d5070;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 40px;
+        }
+
+        .checkmark::before 
+        {
+            content: '✓';
+            font-size: 70px;
+            color: #2d5070;
+            font-weight: 700;
+        }
+
+        .confirmation-message
+        {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 28px;
+            color: #2d3e50;
+            margin-bottom: 40px;
+        }
+
+        .order-details 
+        {
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 40px;
+            display: inline-block;
+            text-align: left;
+            min-width: 500px;
+        }
+
+        .detail-row 
+        {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .detail-label 
+        {
+            color: #2d3e50;
+            font-style: italic;
+        }
+
+        .detail-value 
+        {
+            color: #2d3e50;
+            font-weight: 600;
+        }
+
+        .order-summary 
+        {
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid rgba(45, 62, 80, 0.2);
+        }
+
+        .summary-row 
+        {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .summary-label 
+        {
+            color: #2d3e50;
+            font-weight: 600;
+        }
+
+        .summary-value 
+        {
+            color: #2d3e50;
+        }
+
+        .total-row 
+        {
+            font-size: 18px;
+            font-weight: 700;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 2px solid rgba(45, 62, 80, 0.2);
+        }
+
+        .action-buttons 
+        {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .btn 
+        {
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: opacity 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn:hover 
+        {
+            opacity: 0.9;
+        }
+
+        .btn-primary 
+        {
+            background: #6b7a8a;
+            color: white;
+        }
+
+        .btn-secondary 
+        {
+            background: white;
+            color: #2d3e50;
+            border: 2px solid #2d3e50;
+        }
+
+        @media (max-width: 768px) 
+        {
+            h1 
+            {
+                font-size: 42px;
+            }
+
+            .order-details 
+            {
+                min-width: auto;
+                width: 100%;
+            }
+
+            .action-buttons 
+            {
+                flex-direction: column;
+            }
+
+            .btn 
+            {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-section">
+            <a href="homepage.html" class="back-link"><img src="logo.png" alt="Kitab Manzil Logo" class="logo-icon"></a>
+            
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <select>
+                <option>All categories</option>
+            </select>
+            <button>🔍</button>
+        </div>
+
+        <div class="user-section">
+            <div class="user-links">
+                <a href="login.html">Login/Signup</a>
+               
+            </div>
+            <a href="cartpage.html"> <img src="cart.png" alt="Cart" class="cart-icon"></a>
+        </div>
+    </header>
+
+    <main>
+        <h1>Order Complete!</h1>
+        <p class="subtitle">Thank You For Your Purchase</p>
+
+        <div class="checkmark"></div>
+
+        <p class="confirmation-message">Your Order Has Been Placed!</p>
+
+        <div class="order-details">
+            <div class="detail-row">
+                <span class="detail-label">Your Order Number:</span>
+                <span class="detail-value">K982023</span>
+            </div>
+            <div class="detail-row">
+                <span class="detail-label">ESTIMATED Delivery:</span>
+                <span class="detail-value">4-5 Days</span>
+            </div>
+
+            <div class="order-summary">
+                <div class="summary-row">
+                    <span class="summary-label">Subtotal:</span>
+                    <span class="summary-value">$18.00</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Shipping:</span>
+                    <span class="summary-value">Free</span>
+                </div>
+                <div class="summary-row">
+                    <span class="summary-label">Tax (15%):</span>
+                    <span class="summary-value">$3.70</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span class="summary-label">Total:</span>
+                    <span class="summary-value">$20.70</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <a href="track" class="btn btn-primary">Track Your Order</a>
+            <a href="homepage.html" class="btn btn-secondary">Continue Shopping</a>
+        </div>
+    </main>
+
+</body>
+</html>

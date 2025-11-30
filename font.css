@@ -1,0 +1,10 @@
+@font-face 
+{
+    font-family: "jsMath-cmbx10";
+    src: url("jsMath-cmbx10.ttf") format("truetype");
+}
+
+body 
+{
+    font-family: "MyFont", sans-serif;
+}

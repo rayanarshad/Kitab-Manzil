@@ -1,0 +1,224 @@
+
+
+* 
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body 
+{
+    background-color: #c0d3e2;
+}
+
+
+
+.header 
+{
+    width: 100%;
+    padding: 20px 40px;
+    background: #8296a6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.logo-area 
+{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon 
+{
+    height: 150px;
+    width: 150px;
+    object-fit: contain;
+}
+
+
+
+
+.search-area 
+{
+    display: flex;
+    align-items: center;
+    width: 55%;
+    background: #e6e6e6;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+.search-area input 
+{
+    border: none;
+    background: none;
+    flex: 1;
+    padding: 8px;
+}
+
+.category 
+{
+    border: none;
+    background: none;
+    margin: 0 10px;
+}
+
+.search-btn 
+{
+    border: none;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+
+
+.right-items 
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.cart-icon 
+{
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+
+
+
+.profile-area a 
+{
+    display: block;
+    color: black;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: right;
+}
+
+
+
+.book-section 
+{
+    padding: 20px 40px;
+}
+
+.book-section h3 
+{
+    margin-bottom: 12px;
+}
+
+
+
+.book-row 
+{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+.book-row::-webkit-scrollbar 
+{
+    display: none; 
+}
+.book-card 
+{
+    min-width: 150px;
+    cursor: pointer;
+}
+
+.book-card img 
+{
+    width: 150px;
+    height: 220px;
+    border-radius: 8px;
+}
+
+.book-card p 
+{
+    margin-top: 5px;
+}
+a 
+{
+    text-decoration: none;
+    color: inherit;
+}
+
+.book-card 
+{
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.book-card:hover 
+{
+    transform: translateY(-5px);
+}
+.book-row 
+{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+    user-select: none;
+}
+
+.book-row.active 
+{
+    cursor: grabbing;
+}
+
+.book-row::-webkit-scrollbar 
+{
+    height: 8px;
+
+}
+
+.book-row::-webkit-scrollbar-track 
+{
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.book-row::-webkit-scrollbar-thumb 
+{
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
+.book-card 
+{
+    flex-shrink: 0;
+}
+
+
+category-btn 
+{
+    padding: 10px 20px;
+    background: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #2d3e50;
+    cursor: pointer;
+    transition: background 0.3s;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.category-btn:hover 
+{
+    background: #f0f0f0;
+}

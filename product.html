@@ -1,0 +1,337 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cairo - Kolton Lane | Kitab Manzil</title>
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body 
+        {
+            font-family: 'Lato', sans-serif;
+            background: linear-gradient(to bottom, #7a98b3 0%, #b8c9d9 100%);
+            min-height: 100vh;
+        }
+
+    
+        header 
+        {
+            background: #6b8ba3;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo-section 
+        {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo 
+        {
+            width: 50px;
+            height: 50px;
+            background: white;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+        }
+
+        .brand-name 
+        {
+            color: #2d3e50;
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .brand-tagline 
+        {
+            color: #4a5f75;
+            font-size: 12px;
+        }
+
+        .search-bar 
+        {
+            flex: 1;
+            max-width: 500px;
+            margin: 0 40px;
+            position: relative;
+        }
+
+        .search-bar input 
+        {
+            width: 100%;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+        }
+
+        .search-bar select 
+        {
+            position: absolute;
+            right: 50px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .search-bar button
+        {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        .user-section 
+        {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .user-links 
+        {
+            text-align: right;
+        }
+
+        .user-links a 
+        {
+            display: block;
+            color: #2d3e50;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .cart-icon 
+        {
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+       
+        main {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 40px;
+            background: #c5d5e5;
+            border-radius: 10px;
+            display: flex;
+            gap: 60px;
+        }
+
+        .book-image 
+        {
+            flex-shrink: 0;
+        }
+
+        .book-image img 
+        {
+            width: 300px;
+            height: 450px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .book-details 
+        {
+            flex: 1;
+        }
+
+        .book-title 
+        {
+            font-size: 32px;
+            font-weight: 700;
+            color: #2d3e50;
+            margin-bottom: 10px;
+        }
+
+        .book-price
+        {
+            font-size: 24px;
+            font-weight: 700;
+            color: #2d3e50;
+            margin-bottom: 20px;
+        }
+
+        .book-description 
+        {
+            font-size: 16px;
+            color: #4a5f75;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .book-rating 
+        {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .stars 
+        {
+            color: #2d3e50;
+            font-size: 18px;
+        }
+
+        .rating-text 
+        {
+            color: #2d3e50;
+            font-weight: 700;
+        }
+
+        .action-buttons 
+        {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .btn 
+        {
+
+            padding: 15px 40px;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+
+        .btn:hover 
+        {
+            opacity: 0.9;
+        }
+
+        .btn-primary 
+        {
+            background: #4a6b8a;
+            color: white;
+        }
+
+        .btn-secondary 
+        {
+            background: #a8b8c8;
+            color: #2d3e50;
+        }
+
+        .shipping-info 
+        {
+            display: flex;
+            gap: 40px;
+            padding-top: 30px;
+            border-top: 2px solid #a8b8c8;
+        }
+
+        .info-item 
+        {
+            text-align: center;
+        }
+
+        .info-title 
+        {
+            font-weight: 700;
+            color: #2d3e50;
+            margin-bottom: 5px;
+        }
+
+        .info-text 
+        {
+            font-size: 14px;
+            color: #4a5f75;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-section">
+            <a href="homepage.html" class="back-link"><img src="logo.png" alt="Kitab Manzil Logo" class="logo-icon"></a>
+           
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <select>
+                <option>All categories</option>
+            </select>
+            <button>🔍</button>
+        </div>
+
+        <div class="user-section">
+            <div class="user-links">
+                <a href="index.html">Login/Signup</a>
+                <a href="#profile">My Profile</a>
+            </div>
+            <a href="cartpage.html"> <img src="cart.png" alt="Cart" class="cart-icon"></a>
+        </div>
+    </header>
+
+    <main>
+        <div class="book-image">
+            <img src="book19.png" alt="Cairo by Kolton Lane">
+        </div>
+
+        <div class="book-details">
+            <h1 class="book-title">Cairo - Kolton Lane</h1>
+            <div class="book-price">$8.00</div>
+            
+            <p class="book-description">
+                A calm, steady presence who always finds the right path.
+            </p>
+
+            <div class="book-rating">
+                <div class="stars">★★★★★</div>
+                <div class="rating-text">5.0 (1)</div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-primary">BUY IT NOW</button>
+                <button class="btn btn-secondary">ADD TO CART</button>
+            </div>
+
+            <div class="shipping-info">
+                <div class="info-item">
+                    <div class="info-title">Free Shipping</div>
+                    <div class="info-text">on orders $10+</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Free Returns</div>
+                    <div class="info-text">to 1/30</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-title">Ship to Home delivered</div>
+                    <div class="info-text">in 2-4 business days</div>
+                </div>
+            </div>
+        </div>
+        <script src="search.js"></script>
+        <script src="products-data.js"></script>
+         <script src="cart.js"></script>
+    </main>
+</body>
+</html>
